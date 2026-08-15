@@ -1,0 +1,7 @@
+Bu klasöre "resim.png" adında bir resim dosyası koyun.
+
+main.py çalıştırıldığında bu klasördeki widget.json okunacak ve
+resminiz otomatik olarak ekranda bir widget olarak görünecek.
+
+Farklı bir dosya adı kullanmak isterseniz widget.json içindeki
+"path" değerini de güncelleyin.
